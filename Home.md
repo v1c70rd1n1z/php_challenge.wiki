@@ -12,16 +12,17 @@ Before you clone our git repository, make sure you have already installed an Apa
 `Start > Type: Variables > Select "Edit Environment Variables" > Advanced > Environment Variables > At section "Environment Variables", change "Path" > Add "C:\xampp\php"`
 4. Open Windows Prompt (CMD) and move to C:\xampp\php\. Type:
 `php -r "eval('?>'.file_get_contents('https://getcomposer.org/installer'));" echo @php "%~dp0composer.phar" %*>composer.bat`
-4. Uncomment this line on your C:\xampp\php\php.ini:
+5. Uncomment this line on your C:\xampp\php\php.ini:
 `extension=php_openssl.dll`
-3. Set and Environment Variables
+6. Set and Environment Variables
 `Start > Type: Variables > Select "Edit Environment Variables" > Advanced > Environment Variables > At section "Environment Variables", change "Path" > Add "C:\Program Files\Git\bin"`
-5. On CMD go to C:\xampp\htdocs and type to test composer and git:
+7. On CMD go to C:\xampp\htdocs and type to test composer and git:
 `composer –V
 git --version`
-6. 
-6. Type:
-`composer create-project symfony/framework-standard-edition php_challenge
+8. Create a new project:
+`composer create-project symfony/framework-standard-edition php_challenge`
+9. No terminal, na pasta php_challenge, crie o banco de dados:
+`php bin/console doctrine:database:create
 host: <ENTER>
 port: <ENTER>
 name: php_callenge
@@ -32,10 +33,18 @@ host: <ENTER>
 user: <ENTER>
 password: <ENTER>
 secret: PhPChaLLengEs2IT`
-7. No terminal, na pasta php_challenge, crie o banco de dados:
-`php bin/console doctrine:database:create`
-8. Criar o banco a partir do mapeamento
-php bin/console doctrine:schema:update --force
-9. Baixar "vendors":
+10. Criar o banco a partir do mapeamento
+`php bin/console doctrine:schema:update --force`
+11. Paste our git repository at C:\xampp\htdocs\php_challenge
+12. Update Composer from php_challenge folder at CMD:
+`composer update`
+13. Starts Apache, Mysql at xampp-control
+14. On CMD at C:\xampp\htdocs\php_challenge, run:
+`php bin/consoler server:run`
+15. Access on your browser the link showed at previous step.
+
+Enjoy :)
+
+victor.diniz.ti@gmail.com
 
 
