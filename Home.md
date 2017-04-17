@@ -47,4 +47,10 @@ Enjoy :)
 
 victor.diniz.ti@gmail.com
 
-
+# Screenshots
+![Main](https://preview.ibb.co/cjKj35/main.png)
+![Files](https://preview.ibb.co/dWocO5/files.png)
+![Upload](https://preview.ibb.co/k0XtwQ/upload.png)
+![Database](https://image.ibb.co/fSJNqk/database.png)
+![Rest All](https://preview.ibb.co/hHsRGQ/rest_people.png)
+![Rest One](https://preview.ibb.co/dRETVk/rest_person.png)
