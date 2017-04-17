@@ -37,7 +37,7 @@ secret: PhPChaLLengEs2IT`
 `php bin/console doctrine:schema:update --force`
 11. Paste our git repository at C:\xampp\htdocs\php_challenge
 12. Update Composer from php_challenge folder at CMD:
-`composer update`
+`composer update` and `composer install`
 13. Starts Apache, Mysql at xampp-control
 14. On CMD at C:\xampp\htdocs\php_challenge, run:
 `php bin/consoler server:run`
