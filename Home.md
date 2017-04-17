@@ -33,7 +33,7 @@ host: <ENTER>
 user: <ENTER>
 password: <ENTER>
 secret: PhPChaLLengEs2IT`
-10. Criar o banco a partir do mapeamento
+10. Create database from ORM Doctrine Mapping
 `php bin/console doctrine:schema:update --force`
 11. Paste our git repository at C:\xampp\htdocs\php_challenge
 12. Update Composer from php_challenge folder at CMD:
